@@ -1,0 +1,13 @@
+[project]
+name = "sible-calls"
+version = "0.1.0"
+description = "Airi - Realtime voice conversation agent using LiveKit and Fish Audio"
+requires-python = ">=3.10"
+dependencies = [
+    "livekit-agents[deepgram,openai,silero,fishaudio,turn-detector]~=1.0",
+    "livekit-plugins-noise-cancellation~=0.2",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+agent = "src.agent:main"
